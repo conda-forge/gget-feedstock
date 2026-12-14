@@ -1,14 +1,14 @@
 context:
   name: gget
-  version: "0.30.6"
+  version: "0.30.9"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/de/47/92871c1103dd88a4189efa90deb8290dd6180cbfb74d01c423930d3553ad/gget-${{ version }}.tar.gz
-  sha256: 94d44fa131cd54ca88ee95a934e3ce2ca3db14fbcb7cdb1293906949656d239a
+  url: https://files.pythonhosted.org/packages/1c/1f/a06216b06703cb8e95a7f4d304cade1566da203ccab6010b77c67346daa1/gget-${{ version }}.tar.gz
+  sha256: 62777169e2c0385fd56ddad30c2303a742ab28bbcd1d0ad54a56d758cccdd5f8
 
 build:
   number: 0
